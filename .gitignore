@@ -1,0 +1,152 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# But keep the example file
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# AWS and CDK related
+.aws/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.cer
+*.der
+cdk.context.json
+cdk.json.backup
+
+# Terraform (if used alongside CDK)
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+
+# Secrets and credentials
+secrets/
+credentials/
+*.secrets
+*.credentials
+config.json
+config.yml
+config.yaml
+aws-config.json
+.aws-sam/
+
+# Database dumps and backups
+*.sql
+*.dump
+*.backup
+*.bak
+
+# SSH keys
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+*.ppk
+
+# SSL/TLS certificates and keys
+ssl/
+certs/
+private/
+*.p7b
+*.p7c
+*.p7m
+*.p7s
+
+# Docker secrets
+docker-compose.override.yml
+docker-compose.prod.yml
+.dockerignore.local
+
+# Kubernetes secrets
+kube-config
+*.kubeconfig
+k8s-secrets/
+
+# Local development
+.local/
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Package manager files with potential secrets
+.npmrc
+.yarnrc
+.pip/pip.conf
+.poetry/config.toml
+
+# Editor and IDE specific files with potential secrets
+.vscode/settings.json
+.vscode/launch.json
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+
+# Build artifacts that might contain embedded secrets
+dist/
+build/
+out/
+target/
+
+# Mac specific
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows specific
+Desktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+Thumbs.db:encryptable
+
+# AI generated files
+.claude/
